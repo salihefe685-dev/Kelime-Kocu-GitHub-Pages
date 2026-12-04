@@ -1,0 +1,19 @@
+{
+  "name": "Kelime Koçu",
+  "short_name": "Kelime Koçu",
+  "description": "Sınıfınla İngilizce kelimeleri çalış ve tekrar et.",
+  "lang": "tr",
+  "start_url": ".",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf7ef",
+  "theme_color": "#fbf7ef",
+  "icons": [
+    {
+      "src": "brand/kelime-kocu-icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
